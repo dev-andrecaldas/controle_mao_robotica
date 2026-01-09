@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Robotics-FF4154?style=for-the-badge&logo=robot&logoColor=white" alt="Robótica" />
 </p>
 
-Este projeto consiste no desenvolvimento e programação de uma **Mão Robótica funcional**, controlada por microcontroladores, visando o estudo de biomecânica, automação e controle de servomotores.
+Este projeto consiste no desenvolvimento e programação de uma **Mão Robótica funcional**, controlada por um Arduino UNO, visando o estudo de biomecânica, automação, controle de servomotores e na diminuição de custo das próteses.
 
 ---
 
@@ -24,6 +24,8 @@ Assista à mão robótica em ação, realizando movimentos coordenados e respond
 * **Atuadores:** Servomotores para o controle individual da tração dos dedos.
 * **Linguagem:** C++ otimizado para sistemas embarcados.
 * **Mecânica:** Estrutura articulada feita em impressão 3D com sistema de cabos de tração.
+* **Alimentação:** Baterias de Lítio.
+* **Comunicação:** Bluetooth (HC-05)
 
 ---
 
